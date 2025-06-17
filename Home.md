@@ -390,7 +390,3 @@ function App() {
 * PR atau issue? Yuk open aja!
 
 ---
-
-### 🧾 Lisensi
-
-MIT. Dipakai boleh, dijual juga boleh — asal tetap manfaat buat umat 🙌
